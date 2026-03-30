@@ -1,0 +1,11 @@
+ffmpeg/
+audios/
+chunks/
+embeddings/
+responses/
+*.mp3
+*.webm
+*.json
+*.joblib
+__pycache__/
+whisper/
